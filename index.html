@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Youth Activism & Climate Justice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#home" class="logo">Youth<span>Climate</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links">
+        <a href="#movement">The Movement</a>
+        <a href="#leaders">Young Leaders</a>
+        <a href="#action">Take Action</a>
+        <a href="#interactive">Interactive</a>
+        <a href="#resources">Resources</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero reveal">
+      <div class="hero-content">
+        <p class="eyebrow">Youth Activism and Climate Change</p>
+        <h1>How Young People Are Leading the Charge for Climate Justice</h1>
+        <p class="hero-text">Across the world, students, organizers, artists, and young innovators are demanding a safer, fairer future. Their message is clear: climate action must protect people, communities, and the planet.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#interactive">Try Interactive Tools</a>
+          <a class="btn secondary" href="#movement">Learn More</a>
+        </div>
+      </div>
+      <button class="hero-card pulse-card" id="fact-button" aria-label="Click for a climate fact">
+        <span class="big-number">1.5°C</span>
+        <p id="rotating-fact">Click this card for quick climate justice facts.</p>
+      </button>
+    </section>
+
+    <section id="movement" class="section split reveal">
+      <div>
+        <p class="eyebrow">The Movement</p>
+        <h2>Climate justice is about more than the environment.</h2>
+        <p>Climate change affects everyone, but it does not affect everyone equally. Low-income communities, Indigenous peoples, island nations, and young generations often face the greatest risks while contributing the least to the problem.</p>
+        <p>Youth activists connect climate action with human rights, public health, clean jobs, education, and democratic participation.</p>
+      </div>
+      <div class="feature-grid">
+        <article><h3>School Strikes</h3><p>Students organize walkouts and rallies to demand urgent policy change.</p></article>
+        <article><h3>Community Projects</h3><p>Young people lead tree planting, cleanups, mutual aid, and local resilience work.</p></article>
+        <article><h3>Policy Advocacy</h3><p>Youth councils and campaigns pressure governments to adopt science-based targets.</p></article>
+        <article><h3>Digital Organizing</h3><p>Social media helps campaigns spread, educate, and mobilize across borders.</p></article>
+      </div>
+    </section>
+
+    <section id="leaders" class="section leaders reveal">
+      <p class="eyebrow">Young Leaders</p>
+      <h2>Voices shaping the future</h2>
+      <div class="cards">
+        <article class="card"><div class="icon">🌍</div><h3>Global Organizers</h3><p>Youth-led groups coordinate international climate strikes, petitions, and education campaigns.</p></article>
+        <article class="card"><div class="icon">⚖️</div><h3>Justice Advocates</h3><p>Young activists highlight environmental racism and call for fair solutions that protect vulnerable communities.</p></article>
+        <article class="card"><div class="icon">💡</div><h3>Innovators</h3><p>Students and young entrepreneurs develop renewable energy, sustainable design, and climate tech ideas.</p></article>
+      </div>
+    </section>
+
+    <section class="quote-section reveal">
+      <blockquote>“Young people are not waiting for permission to build a better world. They are organizing, educating, voting, inventing, and holding leaders accountable.”</blockquote>
+    </section>
+
+    <section id="action" class="section action reveal">
+      <div class="action-text">
+        <p class="eyebrow">Take Action</p>
+        <h2>What can you do?</h2>
+        <p>Climate justice begins with learning, speaking up, and working together. Small actions become powerful when communities organize around shared goals.</p>
+      </div>
+      <ol class="steps">
+        <li><span>01</span><strong>Learn the facts</strong><p>Understand climate science and how climate impacts your community.</p></li>
+        <li><span>02</span><strong>Join or start a group</strong><p>Find a school club, local organization, or online network.</p></li>
+        <li><span>03</span><strong>Contact decision-makers</strong><p>Email representatives, attend meetings, and support climate policies.</p></li>
+        <li><span>04</span><strong>Use your voice</strong><p>Create art, write posts, organize events, and encourage others to act.</p></li>
+      </ol>
+    </section>
+
+    <section id="interactive" class="section interactive-zone reveal">
+      <p class="eyebrow">Interactive Toolkit</p>
+      <h2>Explore your climate justice role</h2>
+      <p class="section-intro">Click, answer, build, and track your way through the youth climate movement.</p>
+
+      <div class="tool-grid">
+        <article class="tool-panel quiz-panel">
+          <h3>Climate Action Quiz</h3>
+          <p>Answer three quick questions to discover your activism style.</p>
+          <div id="quiz-card" class="quiz-card">
+            <p id="quiz-question" class="quiz-question"></p>
+            <div id="quiz-options" class="quiz-options"></div>
+            <p id="quiz-result" class="quiz-result" aria-live="polite"></p>
+          </div>
+          <button class="btn primary small" id="restart-quiz">Restart Quiz</button>
+        </article>
+
+        <article class="tool-panel pledge-panel">
+          <h3>Build Your Climate Pledge</h3>
+          <label for="pledge-name">Your name</label>
+          <input id="pledge-name" type="text" placeholder="Example: Rohan" />
+          <label for="pledge-action">Choose an action</label>
+          <select id="pledge-action">
+            <option>start a climate club</option>
+            <option>join a local cleanup</option>
+            <option>write to elected officials</option>
+            <option>teach friends about climate justice</option>
+            <option>reduce waste at school</option>
+          </select>
+          <button class="btn primary small" id="make-pledge">Generate Pledge</button>
+          <div class="pledge-output" id="pledge-output">Your pledge will appear here.</div>
+        </article>
+      </div>
+
+      <div class="tool-grid second-row">
+        <article class="tool-panel checklist-panel">
+          <h3>Action Progress Tracker</h3>
+          <p>Check off actions and watch your impact meter grow.</p>
+          <div class="progress-wrap"><div id="impact-bar"></div></div>
+          <p class="progress-label"><span id="impact-count">0</span>/5 actions completed</p>
+          <div class="checklist">
+            <label><input type="checkbox" class="impact-check"> Shared one climate fact</label>
+            <label><input type="checkbox" class="impact-check"> Signed or created a petition</label>
+            <label><input type="checkbox" class="impact-check"> Joined a youth group</label>
+            <label><input type="checkbox" class="impact-check"> Attended a meeting or event</label>
+            <label><input type="checkbox" class="impact-check"> Helped with a community project</label>
+          </div>
+        </article>
+
+        <article class="tool-panel myth-panel">
+          <h3>Myth vs. Fact Flip Cards</h3>
+          <p>Click each card to reveal the fact.</p>
+          <div class="flip-grid">
+            <button class="flip-card"><span class="front">Myth: Young people cannot influence policy.</span><span class="back">Fact: Youth campaigns have pushed cities, schools, and countries to adopt climate plans.</span></button>
+            <button class="flip-card"><span class="front">Myth: Individual action does not matter.</span><span class="back">Fact: Individual action becomes powerful when it spreads through communities and institutions.</span></button>
+            <button class="flip-card"><span class="front">Myth: Climate justice is only about trees.</span><span class="back">Fact: It also includes health, housing, jobs, transportation, food, and human rights.</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="resources" class="section resources reveal">
+      <p class="eyebrow">Resources</p>
+      <h2>Explore more</h2>
+      <div class="resource-list">
+        <a href="https://www.unicef.org/environment-and-climate-change/youth-action" target="_blank" rel="noreferrer">UNICEF: Youth Action on Climate</a>
+        <a href="https://www.un.org/en/climatechange/youth-in-action" target="_blank" rel="noreferrer">United Nations: Youth in Action</a>
+        <a href="https://fridaysforfuture.org/" target="_blank" rel="noreferrer">Fridays for Future</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created to inform, inspire, and mobilize youth for climate justice.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
